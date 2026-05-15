@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Castoro+Titling&family=Fjalla+One&family=Fleur+De+Leah&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Londrina+Shadow&family=Mea+Culpa&family=Monsieur+La+Doulaise&family=Mr+Dafoe&family=Mrs+Sheppards&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&family=Winky+Rough:ital,wght@0,300..900;1,300..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
+body{
+    margin:0px;
+    padding:0px;
+    background:
+radial-gradient(circle at top left, #e9b881 0%, transparent 35%),
+radial-gradient(circle at bottom right, #d0914d 0%, transparent 30%),
+#e7d7be;
+}
+.main-page{
+
+
+height:100vh;
+}
+.nav-settings{
+    margin-left: auto;
+}
+.logo-name{
+    font-family: "Fleur De Leah", cursive;
+    font-size: 30px;
+    color: white;
+    margin-left: 20px;
+}
+.item-nav{
+        font-family: "Poppins", sans-serif;
+
+    font-size: 20px;
+    color: rgb(24, 27, 29);
+    margin-right: 20px;
+}
+.item-nav:hover{
+    color:
+    rgb(248, 92, 1);
+
+}
+.body-section{
+    height:85vh;
+    padding:20px;
+}
+.box-left{
+    
+    height:100px;
+    font-family: "Inter", sans-serif;
+    text-align: right;
+    padding-top:40px;
+    padding-left:70px;
+}
+.box-right{
+    
+    padding-right:40px;
+}
+.profile-pic{
+height:100%;
+ width:90%;
+ padding:20px;
+}
+.self-intro{
+      font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    color:black;
+}
+
+.about-para{
+     font-family: "Inter", sans-serif;
+    font-size: 20px;
+    color:black;
+}
+.name{
+    
+        font-family: "Poppins", sans-serif;
+
+    font-size: 40px;
+    color: black;
+    
+}
+.about-section{
+    height:100vh;
+    padding:50px;
+    
+}
+.list-of-skills{
+    list-style-type: disc;
+}
+.certification-section{
+    height:100vh;
+    padding:50px;
+}
+.certificate-img{
+    width:80%;
+    height:auto;
+    margin:5px;
+    border-radius: 10px;
+
+} 
+.certificate-box{
+    text-align: center;
+}
+.certificate-img1{
+    width:70%;
+    height:auto;
+    margin:5px;
+    border-radius: 10px;
+} 
+.certificate-name{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    
+}
+.contact-section{
+    height:100vh;
+    padding-top:50px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+}
+.contact-feedback{
+  font-family: "Mr Dafoe", cursive;
+  font-weight:bold;
+  font-size: 75px;
+   letter-spacing: 5px;
+   word-spacing: 8px;
+  color:black;
+  padding-top: 2px;
+  
+}
+.contact-feedback:hover{
+    color: rgb(248, 92, 1);
+
+}
+
+
+.contact{
+  text-align: center;
+  height: 83vh;
+ 
+
+}
+.contact-info{
+  font-size: 20px;
+  font-family: "Winky Sans", sans-serif;
+  color: #333;
+}
+.social-icons{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.social-icon-size{
+  width: 40px;
+  height: 40px;
+  margin:10px;
+}
+.serv-h1{
+  font-size: 40px;
+  font-family: "Fjalla One", sans-serif;
+   letter-spacing: 3px;
+   font-style: semi-bold;
+}
